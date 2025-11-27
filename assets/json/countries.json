@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Tunisie",
+    "capital": "Tunis",
+    "population": "12.4 millions d'habitants",
+    "area": "163,610 km²",
+    "languages": ["Arabe"],
+    "flagAsset": "assets/images/Tunisia_Big.png"
+  },
+  {
+    "name": "France",
+    "capital": "Paris",
+    "population": "67 millions",
+    "area": "551,695 km²",
+    "languages": ["Français"],
+    "flagAsset": "assets/images/flags/france.png"
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "population": "38 millions",
+    "area": "9,984,670 km²",
+    "languages": ["Anglais", "Français"],
+    "flagAsset": "assets/images/flags/canada.png"
+  }
+]
